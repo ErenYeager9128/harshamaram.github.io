@@ -1,0 +1,18 @@
+
+/* Space background layer */
+#space-starfield, #space-planet {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  pointer-events: none;
+}
+#space-starfield {
+  z-index: -2;
+  background: radial-gradient(ellipse at 50% 70%, #020312 0%, #06081d 55%, #00000a 100%);
+}
+#space-planet { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  #space-starfield, #space-planet { display: none; }
+}
